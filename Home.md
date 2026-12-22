@@ -5,10 +5,16 @@
 
 <p align="center"><img src="images/hero.svg" alt="Your agents do the science; Bio-STEWARD keeps it checkable" width="100%"></p>
 
-> **Your agents move fast. Your science stays checkable.** Bio-STEWARD is a small command-line tool (`steward`), 24
+> **Your agents move fast. Your science stays checkable.** Bio-STEWARD is a small command-line tool (`steward`), 26
 > portable Agent Skills, a GitHub Action, pre-commit hooks and a Claude Code plugin. It keeps a deterministic record of
 > what was planned, run, frozen, found and claimed, and refuses the controlled operations (runs, unsealing, spend,
 > policy changes) that you did not approve.
+
+## 🎬 Watch: can you spot the three mistakes?
+<p align="center"><a href="https://youtu.be/mqwIC_NfBwI"><img src="images/video.png" alt="Watch on YouTube: Your AI Agent Made 3 Mistakes. Can You Spot Them? (1 minute)" width="72%"></a></p>
+
+More videos and Shorts on AI and biology: [Artificially Scientific](https://www.youtube.com/@ArtificiallyScientific) on YouTube, a channel Muiz Khan makes
+for fun. Fact stays fact, and fiction is labelled as fiction.
 
 ## 🧭 Start here
 | If you want to… | Read |
@@ -25,7 +31,7 @@
 
 ## ⚡ In thirty seconds
 ```bash
-uv tool install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v0.21.1"
+uv tool install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v1.4.0"
 cd your-research-repo
 steward init --skills .agents/skills
 steward check --summary

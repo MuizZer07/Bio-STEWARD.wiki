@@ -3,12 +3,12 @@
 ## 1. Install
 Bio-STEWARD needs Python 3.11 or newer. Install it as a tool, from a release tag:
 ```bash
-uv tool install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v0.21.1"
-# or: pipx install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v0.21.1"
+uv tool install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v1.4.0"
+# or: pipx install "git+https://github.com/MuizZer07/Bio-STEWARD.git@v1.4.0"
 steward --version
 ```
 It is a development tool, never a runtime dependency of your analysis. To pin it in a requirements file:
-`bio-steward @ git+https://github.com/MuizZer07/Bio-STEWARD.git@v0.21.1`.
+`bio-steward @ git+https://github.com/MuizZer07/Bio-STEWARD.git@v1.4.0`.
 
 ## 2. Set up a repository
 ```bash

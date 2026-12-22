@@ -1,1 +1,1 @@
-Bio-STEWARD · MIT · [doi:10.5281/zenodo.24548977](https://doi.org/10.5281/zenodo.24548977) · [User guide](https://github.com/MuizZer07/Bio-STEWARD/blob/main/docs/index.md) · [Changelog](https://github.com/MuizZer07/Bio-STEWARD/blob/main/CHANGELOG.md)
+Bio-STEWARD · MIT · [doi:10.5281/zenodo.24548977](https://doi.org/10.5281/zenodo.24548977) · [YouTube](https://www.youtube.com/@ArtificiallyScientific) · [User guide](https://github.com/MuizZer07/Bio-STEWARD/blob/main/docs/index.md) · [Changelog](https://github.com/MuizZer07/Bio-STEWARD/blob/main/CHANGELOG.md)
